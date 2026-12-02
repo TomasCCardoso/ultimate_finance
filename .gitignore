@@ -1,0 +1,27 @@
+# Segredos
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Base de dados e caches
+*.db
+*.sqlite3
+.cache/
+.pytest_cache/
+
+# Modelos e dados grandes
+models/
+*.bin
+*.safetensors
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
