@@ -1,0 +1,455 @@
+{
+  "companies": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Semicondutores / IA",
+      "hq_lat": 37.3707,
+      "hq_lon": -121.9702,
+      "hq_country": "United States",
+      "description": "Concebe GPUs e plataformas de IA. Não fabrica os próprios chips: depende da TSMC para o fabrico, da SK Hynix e da Micron para memória HBM, e da ASML para equipamento de litografia.",
+      "keywords": ["NVIDIA", "NVDA", "GeForce", "Blackwell", "H100", "CUDA", "data center GPU"],
+      "aliases": ["NVIDIA", "Nvidia", "NVDA", "GeForce", "Blackwell", "H100"],
+      "locations": [
+        {
+          "name": "Sede — Santa Clara",
+          "kind": "headquarters",
+          "lat": 37.3707,
+          "lon": -121.9702,
+          "country": "United States",
+          "description": "Sede da NVIDIA. A empresa desenha os chips, mas a produção física está entregue a parceiros na Ásia."
+        },
+        {
+          "name": "TSMC — Hsinchu",
+          "kind": "fab",
+          "lat": 24.781,
+          "lon": 121.003,
+          "country": "Taiwan",
+          "description": "A TSMC fabrica os aceleradores de IA da NVIDIA em processos avançados. Uma perturbação em Taiwan afeta diretamente a oferta."
+        },
+        {
+          "name": "TSMC Fab 18 — Tainan",
+          "kind": "fab",
+          "lat": 23.097,
+          "lon": 120.276,
+          "country": "Taiwan",
+          "description": "Fabrico em 3 nm e 5 nm, essencial para GPUs de gama alta e para os sistemas de IA mais recentes."
+        },
+        {
+          "name": "TSMC Arizona — Phoenix",
+          "kind": "fab",
+          "lat": 33.4484,
+          "lon": -112.074,
+          "country": "United States",
+          "description": "Capacidade da TSMC nos EUA, relevante para reduzir a concentração geográfica do fabrico."
+        },
+        {
+          "name": "SK Hynix — Icheon",
+          "kind": "supplier",
+          "lat": 37.272,
+          "lon": 127.435,
+          "country": "South Korea",
+          "description": "Fornece memória HBM usada nos aceleradores de IA. A oferta de HBM é um dos principais gargalos do setor."
+        },
+        {
+          "name": "ASML — Veldhoven",
+          "kind": "supplier",
+          "lat": 51.403,
+          "lon": 5.404,
+          "country": "Netherlands",
+          "description": "A ASML fornece as máquinas de litografia EUV necessárias ao fabrico avançado da TSMC. É um fornecedor de segundo nível, mas crítico."
+        },
+        {
+          "name": "Foxconn — Taipei",
+          "kind": "assembly",
+          "lat": 25.033,
+          "lon": 121.5654,
+          "country": "Taiwan",
+          "description": "Montagem de placas e sistemas com GPUs NVIDIA, incluindo servidores de IA para clientes empresariais."
+        },
+        {
+          "name": "Datacenters — Ashburn",
+          "kind": "datacenter",
+          "lat": 39.0438,
+          "lon": -77.4874,
+          "country": "United States",
+          "description": "Concentração de datacenters de hyperscalers, os principais compradores de GPUs de IA da NVIDIA."
+        },
+        {
+          "name": "Mercado — Pequim",
+          "kind": "market",
+          "lat": 39.9042,
+          "lon": 116.4074,
+          "country": "China",
+          "description": "Mercado importante e sujeito a controlos de exportação dos EUA, que podem limitar vendas de chips avançados."
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Eletrónica de consumo",
+      "hq_lat": 37.3349,
+      "hq_lon": -122.009,
+      "hq_country": "United States",
+      "description": "Concebe iPhone, Mac, iPad e serviços. A montagem está concentrada na Ásia e os chips próprios são fabricados pela TSMC; a empresa é também exposta a fornecedores de ecrãs e vidro.",
+      "keywords": ["Apple Inc", "AAPL", "iPhone", "MacBook", "Tim Cook", "App Store", "Apple Silicon"],
+      "aliases": ["Apple", "Apple Inc", "AAPL", "iPhone", "MacBook", "Apple Silicon"],
+      "locations": [
+        {
+          "name": "Sede — Apple Park, Cupertino",
+          "kind": "headquarters",
+          "lat": 37.3349,
+          "lon": -122.009,
+          "country": "United States",
+          "description": "Sede da Apple. Design, engenharia e serviços estão concentrados na Califórnia; a produção é externa."
+        },
+        {
+          "name": "TSMC — Hsinchu",
+          "kind": "supplier",
+          "lat": 24.781,
+          "lon": 121.003,
+          "country": "Taiwan",
+          "description": "Fabrica os chips Apple Silicon (A-series e M-series). A dependência da TSMC liga a Apple ao risco geopolítico de Taiwan."
+        },
+        {
+          "name": "Foxconn — Zhengzhou",
+          "kind": "assembly",
+          "lat": 34.7466,
+          "lon": 113.6254,
+          "country": "China",
+          "description": "Um dos maiores polos de montagem de iPhone do mundo. Perturbações laborais ou logísticas aqui afetam as entregas."
+        },
+        {
+          "name": "Pegatron — Kunshan",
+          "kind": "assembly",
+          "lat": 31.385,
+          "lon": 120.98,
+          "country": "China",
+          "description": "Montagem de iPhone e outros dispositivos; parte da capacidade está a ser diversificada para fora da China."
+        },
+        {
+          "name": "Tata Electronics — Hosur",
+          "kind": "assembly",
+          "lat": 12.7409,
+          "lon": 77.8253,
+          "country": "India",
+          "description": "Montagem de iPhone na Índia, parte da estratégia de diversificação da cadeia de abastecimento."
+        },
+        {
+          "name": "Foxconn — Bac Giang",
+          "kind": "assembly",
+          "lat": 21.2731,
+          "lon": 106.1946,
+          "country": "Vietnam",
+          "description": "Montagem de MacBooks, iPads e acessórios, reduzindo a concentração na China."
+        },
+        {
+          "name": "Samsung Display — Asan",
+          "kind": "supplier",
+          "lat": 36.7898,
+          "lon": 127.0018,
+          "country": "South Korea",
+          "description": "Fornece painéis OLED para iPhone. A capacidade e os preços dos painéis influenciam a margem da Apple."
+        },
+        {
+          "name": "Corning — Harrodsburg",
+          "kind": "supplier",
+          "lat": 37.7623,
+          "lon": -84.8433,
+          "country": "United States",
+          "description": "Produz o vidro Ceramic Shield usado nos iPhone, um exemplo de fornecedor crítico nos EUA."
+        },
+        {
+          "name": "Mercado — Nova Iorque",
+          "kind": "market",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "country": "United States",
+          "description": "Maior mercado da Apple e centro dos investidores institucionais que seguem a empresa."
+        },
+        {
+          "name": "Mercado — Xangai",
+          "kind": "market",
+          "lat": 31.2304,
+          "lon": 121.4737,
+          "country": "China",
+          "description": "Mercado crucial para as vendas de iPhone, sujeito à concorrência local e a regras próprias."
+        },
+        {
+          "name": "Mercado — Londres",
+          "kind": "market",
+          "lat": 51.5074,
+          "lon": -0.1278,
+          "country": "United Kingdom",
+          "description": "Um dos principais mercados europeus da Apple e ponto de entrada para o Reino Unido."
+        }
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing",
+      "sector": "Semicondutores",
+      "hq_lat": 24.774,
+      "hq_lon": 120.997,
+      "hq_country": "Taiwan",
+      "description": "Maior fabricante de semicondutores por encomenda do mundo. Fabrica chips para NVIDIA, Apple, AMD, Qualcomm e Broadcom.",
+      "keywords": ["TSMC", "Taiwan Semiconductor", "TSM", "semiconductor foundry", "advanced node"],
+      "aliases": ["TSMC", "Taiwan Semiconductor", "TSM"],
+      "countries": ["Taiwan", "United States", "Japan", "Germany"],
+      "locations": [
+        {
+          "name": "Sede — Hsinchu",
+          "kind": "headquarters",
+          "lat": 24.774,
+          "lon": 120.997,
+          "country": "Taiwan",
+          "description": "Sede e principal centro de fabrico avançado da TSMC."
+        },
+        {
+          "name": "Fab 18 — Tainan",
+          "kind": "fab",
+          "lat": 23.097,
+          "lon": 120.276,
+          "country": "Taiwan",
+          "description": "Fabrico em 3 nm, usado por NVIDIA e Apple."
+        },
+        {
+          "name": "TSMC Arizona — Phoenix",
+          "kind": "fab",
+          "lat": 33.4484,
+          "lon": -112.074,
+          "country": "United States",
+          "description": "Fábrica nos EUA para diversificar a produção e responder a incentivos governamentais."
+        },
+        {
+          "name": "JASM — Kumamoto",
+          "kind": "fab",
+          "lat": 32.803,
+          "lon": 130.708,
+          "country": "Japan",
+          "description": "Fábrica no Japão, focada em processos maduros e capacidade regional."
+        }
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding",
+      "sector": "Equipamento de semicondutores",
+      "hq_lat": 51.403,
+      "hq_lon": 5.404,
+      "hq_country": "Netherlands",
+      "description": "Único fornecedor de máquinas de litografia EUV em escala comercial. É um fornecedor crítico da TSMC, Samsung e Intel.",
+      "keywords": ["ASML", "EUV lithography", "semiconductor equipment", "Veldhoven"],
+      "aliases": ["ASML", "EUV"],
+      "countries": ["Netherlands", "Taiwan", "United States", "South Korea"],
+      "locations": [
+        {
+          "name": "Sede — Veldhoven",
+          "kind": "headquarters",
+          "lat": 51.403,
+          "lon": 5.404,
+          "country": "Netherlands",
+          "description": "Sede e centro de engenharia da ASML."
+        },
+        {
+          "name": "ASML Taiwan — Linkou",
+          "kind": "supplier",
+          "lat": 25.077,
+          "lon": 121.365,
+          "country": "Taiwan",
+          "description": "Apoio técnico e instalação de máquinas EUV nas fábricas da TSMC."
+        },
+        {
+          "name": "ASML Wilton — Connecticut",
+          "kind": "supplier",
+          "lat": 41.195,
+          "lon": -73.437,
+          "country": "United States",
+          "description": "Centro de desenvolvimento de sistemas de litografia nos EUA."
+        }
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "sector": "Semicondutores / RF",
+      "hq_lat": 32.896,
+      "hq_lon": -117.197,
+      "hq_country": "United States",
+      "description": "Concebe modems, processadores móveis e componentes de RF. Fornece modems à Apple e está exposta ao ciclo dos smartphones e às licenças de patentes.",
+      "keywords": ["Qualcomm", "QCOM", "Snapdragon", "5G modem", "RF front-end"],
+      "aliases": ["Qualcomm", "QCOM", "Snapdragon"],
+      "countries": ["United States", "Taiwan", "China", "South Korea"],
+      "locations": []
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "Semicondutores / Redes",
+      "hq_lat": 37.4419,
+      "hq_lon": -122.143,
+      "hq_country": "United States",
+      "description": "Fornece semicondutores para redes, banda larga e RF, além de software empresarial. É fornecedora da Apple e concorrente da NVIDIA em aceleradores personalizados.",
+      "keywords": ["Broadcom", "AVGO", "custom ASIC", "networking chip", "VMware"],
+      "aliases": ["Broadcom", "AVGO"],
+      "countries": ["United States", "Taiwan", "Singapore", "China"],
+      "locations": []
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Semicondutores",
+      "hq_lat": 37.3541,
+      "hq_lon": -121.9552,
+      "hq_country": "United States",
+      "description": "Concorrente direta da NVIDIA em GPUs e aceleradores de IA, e da Intel em CPUs. Também depende da TSMC para fabrico.",
+      "keywords": ["AMD", "Advanced Micro Devices", "Instinct", "EPYC", "Ryzen"],
+      "aliases": ["AMD", "Advanced Micro Devices", "Instinct", "EPYC"],
+      "countries": ["United States", "Taiwan", "China", "Malaysia"],
+      "locations": [
+        {
+          "name": "Sede — Santa Clara",
+          "kind": "headquarters",
+          "lat": 37.3541,
+          "lon": -121.9552,
+          "country": "United States",
+          "description": "Sede da AMD; os chips são fabricados pela TSMC."
+        },
+        {
+          "name": "AMD Taiwan — Tainan",
+          "kind": "supplier",
+          "lat": 22.999,
+          "lon": 120.227,
+          "country": "Taiwan",
+          "description": "Equipa de engenharia e coordenação com a TSMC para os processos de fabrico."
+        },
+        {
+          "name": "AMD Penang",
+          "kind": "assembly",
+          "lat": 5.414,
+          "lon": 100.329,
+          "country": "Malaysia",
+          "description": "Teste e montagem de processadores, parte da cadeia asiática da AMD."
+        }
+      ]
+    },
+    {
+      "ticker": "ERIC",
+      "name": "Ericsson",
+      "sector": "Telecomunicações",
+      "hq_lat": 59.405,
+      "hq_lon": 17.945,
+      "hq_country": "Sweden",
+      "description": "Fornecedor de equipamento e software para redes móveis 4G/5G. Está a integrar aceleradores de IA da NVIDIA em soluções de RAN.",
+      "keywords": ["Ericsson", "ERIC", "5G RAN", "telecom equipment", "Kista"],
+      "aliases": ["Ericsson", "ERIC"],
+      "countries": ["Sweden", "United States", "India", "China"],
+      "locations": [
+        {
+          "name": "Sede — Kista, Estocolmo",
+          "kind": "headquarters",
+          "lat": 59.405,
+          "lon": 17.945,
+          "country": "Sweden",
+          "description": "Sede e principal centro de I&D da Ericsson."
+        }
+      ]
+    },
+    {
+      "ticker": "NOK",
+      "name": "Nokia",
+      "sector": "Telecomunicações",
+      "hq_lat": 60.2055,
+      "hq_lon": 24.6559,
+      "hq_country": "Finland",
+      "description": "Fornecedor de redes móveis e fixas, concorrente da Ericsson. A exposição a operadores de telecomunicações torna-a sensível ao ciclo de investimento em 5G.",
+      "keywords": ["Nokia", "NOK", "5G network", "telecom infrastructure", "Espoo"],
+      "aliases": ["Nokia", "NOK"],
+      "countries": ["Finland", "United States", "India", "China"],
+      "locations": [
+        {
+          "name": "Sede — Espoo",
+          "kind": "headquarters",
+          "lat": 60.2055,
+          "lon": 24.6559,
+          "country": "Finland",
+          "description": "Sede da Nokia e centro de redes móveis."
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "Memória / Semicondutores",
+      "hq_lat": 43.615,
+      "hq_lon": -116.2023,
+      "hq_country": "United States",
+      "description": "Produz DRAM e memória HBM usada em aceleradores de IA. É um fornecedor crítico da NVIDIA e um concorrente da SK Hynix e da Samsung.",
+      "keywords": ["Micron", "MU", "HBM", "DRAM", "memory chip"],
+      "aliases": ["Micron", "MU", "HBM"],
+      "countries": ["United States", "Japan", "Taiwan", "Singapore"],
+      "locations": [
+        {
+          "name": "Sede — Boise",
+          "kind": "headquarters",
+          "lat": 43.615,
+          "lon": -116.2023,
+          "country": "United States",
+          "description": "Sede da Micron e centro de desenvolvimento de memória."
+        },
+        {
+          "name": "Micron Hiroshima",
+          "kind": "fab",
+          "lat": 34.385,
+          "lon": 132.455,
+          "country": "Japan",
+          "description": "Fábrica de DRAM e HBM no Japão, relevante para a oferta de memória para IA."
+        }
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "sector": "Propriedade intelectual de semicondutores",
+      "hq_lat": 52.2053,
+      "hq_lon": 0.1218,
+      "hq_country": "United Kingdom",
+      "description": "Licencia arquiteturas de CPU usadas em smartphones, PCs e servidores. A NVIDIA, Apple e Qualcomm dependem das suas licenças.",
+      "keywords": ["Arm Holdings", "ARM", "CPU architecture", "licensing", "Cambridge"],
+      "aliases": ["Arm", "ARM", "Arm Holdings"],
+      "countries": ["United Kingdom", "United States", "Taiwan", "China"],
+      "locations": [
+        {
+          "name": "Sede — Cambridge",
+          "kind": "headquarters",
+          "lat": 52.2053,
+          "lon": 0.1218,
+          "country": "United Kingdom",
+          "description": "Sede da Arm e centro de desenvolvimento de arquiteturas de CPU."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"from": "NVDA", "to": "TSM", "type": "supplier"},
+    {"from": "NVDA", "to": "ASML", "type": "supplier"},
+    {"from": "NVDA", "to": "MU", "type": "supplier"},
+    {"from": "NVDA", "to": "ARM", "type": "supplier"},
+    {"from": "NVDA", "to": "AMD", "type": "competitor"},
+    {"from": "NVDA", "to": "AVGO", "type": "competitor"},
+    {"from": "NVDA", "to": "QCOM", "type": "same_sector"},
+    {"from": "AAPL", "to": "TSM", "type": "supplier"},
+    {"from": "AAPL", "to": "QCOM", "type": "supplier"},
+    {"from": "AAPL", "to": "AVGO", "type": "supplier"},
+    {"from": "AAPL", "to": "ARM", "type": "supplier"},
+    {"from": "TSM", "to": "ASML", "type": "supplier"},
+    {"from": "AMD", "to": "TSM", "type": "supplier"},
+    {"from": "AVGO", "to": "TSM", "type": "supplier"},
+    {"from": "QCOM", "to": "ARM", "type": "supplier"},
+    {"from": "ERIC", "to": "NOK", "type": "competitor"},
+    {"from": "ERIC", "to": "NVDA", "type": "partner"}
+  ]
+}

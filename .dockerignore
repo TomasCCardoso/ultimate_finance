@@ -1,0 +1,15 @@
+.git
+.gitignore
+.freebuff
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.venv
+**/venv
+**/*.db
+**/*.sqlite3
+**/.env
+**/models
+backend/tests
+docs
+README.md

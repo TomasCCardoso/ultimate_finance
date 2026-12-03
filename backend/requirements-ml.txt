@@ -1,0 +1,7 @@
+# Optional: FinBERT sentiment backend.
+# Without these packages the app automatically falls back to a small financial
+# lexicon, so the rest of the application always works.
+# Install with: pip install -r requirements-ml.txt
+torch>=2.5.0
+transformers>=4.46.0,<5.0
+safetensors>=0.4.5

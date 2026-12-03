@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta
+    name="description"
+    content="Globo 3D de notícias geolocalizadas e investimentos em semicondutores e telecomunicações."
+  />
+  <title>ÓRBITA · Globo de Notícias e Investimentos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Órbita, página inicial">
+        <span class="brand-orbit" aria-hidden="true"><i></i></span>
+        <span class="brand-text">
+          <strong>ÓRBITA</strong>
+          <small>Notícias &amp; Investimentos</small>
+        </span>
+      </a>
+
+      <div class="chips-wrap">
+        <span class="chips-label">Acompanhar</span>
+        <nav id="company-chips" class="chips" aria-label="Empresas acompanhadas"></nav>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="refresh-news" class="btn btn-ghost" type="button" title="Recolher notícias agora">
+          <span class="btn-icon" aria-hidden="true">↻</span>
+          <span class="btn-label">Atualizar notícias</span>
+        </button>
+        <button
+          id="toggle-panel"
+          class="btn btn-square"
+          type="button"
+          aria-label="Mostrar ou ocultar painel lateral"
+          aria-expanded="true"
+          aria-controls="panel"
+        >
+          <span id="toggle-panel-icon" aria-hidden="true">›</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div id="globe" aria-label="Globo 3D com notícias e locais da cadeia de abastecimento"></div>
+      <div class="globe-vignette" aria-hidden="true"></div>
+
+      <div class="hud-top">
+        <div class="status-pill">
+          <span id="feed-dot" class="status-dot" aria-hidden="true"></span>
+          <span id="feed-status" role="status" aria-live="polite">A ligar ao feed…</span>
+        </div>
+        <p class="hud-hint">Arrasta para rodar · scroll para aproximar · clica num ponto</p>
+      </div>
+
+      <div class="hud-bottom">
+        <section class="filters-card" aria-label="Filtros do globo">
+          <div class="filter-controls">
+            <label class="field">
+              <span>Categoria</span>
+              <select id="filter-category"></select>
+            </label>
+            <label class="field">
+              <span>Janela temporal</span>
+              <select id="filter-window"></select>
+            </label>
+          </div>
+          <div id="legend" class="legend"></div>
+        </section>
+      </div>
+
+      <aside id="panel" class="panel" aria-label="Painel de detalhes">
+        <div id="panel-content" class="panel-scroll"></div>
+      </aside>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+      <div id="boot" class="boot">
+        <div class="boot-inner">
+          <span class="brand-orbit brand-orbit-large" aria-hidden="true"><i></i></span>
+          <p class="eyebrow">A preparar a órbita</p>
+          <h1>A carregar o globo…</h1>
+          <div class="boot-bar"><span></span></div>
+          <p class="boot-note">A ligar à API e a carregar a textura da Terra.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <noscript>
+    <div class="noscript">Esta aplicação precisa de JavaScript ativado para mostrar o globo.</div>
+  </noscript>
+
+  <script src="https://unpkg.com/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
+  <script type="module" src="js/globe.js"></script>
+</body>
+</html>
