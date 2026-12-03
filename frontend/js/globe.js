@@ -138,7 +138,8 @@ function setupGlobe() {
     .pointRadius((point) => point.radius)
     .pointLabel((point) => point.tooltip)
     .onPointClick((point) => {
-      if (point?.event) selectEvent(point.event);
+      const event = point?.event || point;
+      if (event?.id) selectEvent(event);
     })
     .labelsData([])
     .labelLat((location) => location.lat)
